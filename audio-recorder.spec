@@ -4,10 +4,10 @@
 Summary:	Audio recorder for the GNOME
 Name:		audio-recorder
 Version:	3.3.4
-Release:	2
+Release:	3
 License:	GPLv3+
 Group:		Sound
-Url:		https://launchpad.net/audio-recorder/+archive/ubuntu/ppa
+Url:		https://launchpad.net/~audio-recorder
 #Source0:	https://launchpad.net/%{name}/trunk/%{version}/+download/%{name}_%{version}.tar.xz
 Source0:	https://launchpad.net/~audio-recorder/+archive/ubuntu/ppa/+sourcefiles/audio-recorder/%{version}~%{ubuntuversion}/audio-recorder_%{version}~%{ubuntuversion}.tar.gz
 Patch0:		audio-recorder-use-ayatanta-appindicator.patch
